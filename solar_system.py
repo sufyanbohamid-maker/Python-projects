@@ -1,5 +1,5 @@
 print("How long does it take each planet in the solar system to complete a rotation around itself and around the sun ☀️ ?")
-print("Planets : [Mercury 🌑 , Venus, Earth 🌏 , Mars, Jubiter, Saturn 🪐 , Uranus, Neptune]")
+print("Planets : [mercury 🌑 , venus, earth 🌏 , mars, jubiter, saturn 🪐 , uranus, neptune]")
 print("Note : if you wanna exit, just enter *exit*")
 while True:
 	choice = input("Enter the Planet: ").lower().strip()
@@ -21,7 +21,7 @@ while True:
 		print("Duration of rotation around the sun: 687 earth day")
 	elif choice == "jubiter":
 		print("Duration of rotation around the axis: 9 hours, 55 minute")
-		print("Duration of rotation around the sun: 11,86 earth year")
+		print("Duration of rotation around the sun: 11.86 earth year")
 	elif choice == "saturn":
 		print("Duration of rotation around the axis: 10 hours, 33 minute")
 		print("Duration of rotation around the sun: 29.45 earth year")
