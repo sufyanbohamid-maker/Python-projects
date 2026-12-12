@@ -1,6 +1,6 @@
 import random
 name = input("Enter your name: ")
-print(f"Hi {name} welcome To this simple fun Game. I will choose a number between 1 -> 100, and you you have to guess it.\nLet's Go!")
+print(f"Hi 👋 {name} welcome To this simple fun Game. I will choose a number between 1 -> 100, and you you have to guess it.\nLet's Go!")
 secret = random.randint(1, 100)
 attemps = 0
 while True:
