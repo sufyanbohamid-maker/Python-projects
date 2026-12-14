@@ -55,17 +55,17 @@ while True:
 				number1 = int(input("Enter first number: "))
 				break
 			except ValueError:
-				print("please enter a number❗️.")
+				print("There is an Error❗️,please enter a number.")
 		while True:
 			try:
 				number2 = int(input("Enter second number: "))
 				break
 			except ValueError:
-				print("please enter a number❗️.")
+				print("There is an Error❗️,please enter a number.")
 		while True:
 				calculator = input("Enter calculator [+, -, *, /]: ")
 				if calculator not in ["+", "-", "*", "/"]:
-					print("please enter the operation❗️: [+, -, *, /].")
+					print("There is an Error❗️,please enter the operation: [+, -, *, /].")
 				else:
 					break
 		def calcul(num1, num2, oper):
