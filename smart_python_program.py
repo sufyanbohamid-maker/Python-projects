@@ -49,20 +49,33 @@ while True:
 				print(f"I shoose: {secret2}\nYou win!")
 				player_score += 1
 	elif choice_program == 3:
-		print("Welcome To this simple smart calculator +×÷/123 ")
-		number1 = int(input("Enter first number: "))
-		number2 = int(input("Enter second number: "))
-		calculator = input("Enter calculator [+, -, *, /]: ")
-		def calcul(num1, num2):
-			if calculator == "+":
+		print("Welcome To this simple smart calculator + × ÷ / 1 2 3 ".upper())
+		while True:
+			try:
+				number1 = int(input("Enter first number: "))
+				break
+			except ValueError:
+				print("please enter a number❗️.")
+		while True:
+			try:
+				number2 = int(input("Enter second number: "))
+				break
+			except ValueError:
+				print("please enter a number❗️.")
+		while True:
+				calculator = input("Enter calculator [+, -, *, /]: ")
+				if calculator not in ["+", "-", "*", "/"]:
+					print("please enter the operation❗️: [+, -, *, /].")
+				else:
+					break
+		def calcul(num1, num2, oper):
+			if oper == "+":
 				return num1 + num2
-			elif calculator == "-":
+			elif oper == "-":
 				return num1 - num2
-			elif calculator == "*":
+			elif oper == "*":
 				return num1 * num2
-			elif calculator == "/":
+			elif oper == "/":
 				return num1 / num2
-			else:
-				print("There is an Error❗️! Try again.")
-		result = calcul(number1, number2)
+		result = calcul(number1, number2, calculator)
 		print("Result: ",result)
